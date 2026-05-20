@@ -3,174 +3,249 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akansha | Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <title>Akansha | Freelance Automation & Data Specialist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <div class="blob-bg"></div>
+    <!-- Glow effects in background -->
+    <div class="glow-sphere sphere-1"></div>
+    <div class="glow-sphere sphere-2"></div>
+    <div class="glow-sphere sphere-3"></div>
     
     <nav>
-        <div class="logo">A.</div>
+        <div class="logo">Akansha<span class="dot">.</span></div>
         <ul class="nav-links">
             <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact" class="btn-primary">Contact Me</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Work Portfolio</a></li>
+            <li><a href="#contact" class="btn-primary">Hire Me</a></li>
         </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
     </nav>
 
     <header class="hero" id="home">
         <div class="hero-content">
-            <h1>Hi, I'm <span class="gradient-text">Akansha</span></h1>
-            <h2 class="typewriter"></h2>
-            <p>Transforming complex datasets into actionable insights and automating tedious workflows to drive business efficiency.</p>
+            <span class="badge"><i class="fa-solid fa-bolt"></i> Available for Custom Freelance Gigs</span>
+            <h1>I Build <span class="gradient-text typewriter"></span></h1>
+            <p class="hero-subtext">Helping businesses automate tedious manual tasks, scrape high-value web data, and turn messy spreadsheets into powerful interactive dashboards.</p>
             <div class="hero-buttons">
-                <a href="#projects" class="btn-primary">View My Work</a>
-                <a href="https://github.com/AKANSHA200165" target="_blank" class="btn-secondary">GitHub Profile</a>
+                <a href="#services" class="btn-primary"><i class="fa-solid fa-rocket"></i> My Services</a>
+                <a href="#projects" class="btn-secondary">Explore Work</a>
+                <a href="#contact" class="btn-outline">Get a Free Quote</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-num">10+</span>
+                    <span class="stat-label">Successful Projects</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">20x</span>
+                    <span class="stat-label">Time Saved for Clients</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">100%</span>
+                    <span class="stat-label">Custom Automation</span>
+                </div>
             </div>
         </div>
     </header>
 
-    <section id="skills" class="skills-section">
-        <h2 class="section-title">My Arsenal</h2>
-        <div class="skills-grid">
-            <div class="skill-card">
-                <h3>Data Analysis</h3>
-                <p>Python, SQL, Pandas, PowerBI</p>
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <div class="about-content">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-heading">Translating Complex Requirements Into Working Automation</h2>
+                <p>I specialize in building custom scripts, automated web scrapers, and intuitive data analytics dashboards that optimize business workflows. If there's a repetitive task on a website, a sheet of messy numbers, or a file processing bottleneck in your business—<strong>I can automate it for you.</strong></p>
+                <div class="features-list">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span><strong>Problem-Focused:</strong> I design custom code around your exact specifications.</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span><strong>Fast Turnaround:</strong> Lightweight, clean scripts ready for production.</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span><strong>End-to-End Support:</strong> Free consulting on your initial business requirements.</span>
+                    </div>
+                </div>
             </div>
-            <div class="skill-card">
-                <h3>Automation</h3>
-                <p>Puppeteer, Node.js, Web Scraping</p>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <span class="section-tag center">Freelance Offerings</span>
+        <h2 class="section-title">What I Can Do For You</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-spider"></i></div>
+                <h3>Web Scraping & Data Extraction</h3>
+                <p>Scrape directories, e-commerce listings, real estate tables, or business portals. Export raw web data directly into CSV, JSON, or Google Sheets.</p>
+                <ul class="service-bullets">
+                    <li><i class="fa-solid fa-chevron-right"></i> Custom Puppeteer & Node.js Scrapers</li>
+                    <li><i class="fa-solid fa-chevron-right"></i> Dynamic & Javascript-heavy Websites</li>
+                    <li><i class="fa-solid fa-chevron-right"></i> B2B Lead List Generation</li>
+                </ul>
             </div>
-            <div class="skill-card">
-                <h3>Development</h3>
-                <p>C++, HTML/CSS, Git, DBMS</p>
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-robot"></i></div>
+                <h3>Process & Workflow Automation</h3>
+                <p>Automate repetitive web forms, file converters, image resizing systems, account setups, or notifications to save your team hours of manual work.</p>
+                <ul class="service-bullets">
+                    <li><i class="fa-solid fa-chevron-right"></i> Custom Python & Javascript Bots</li>
+                    <li><i class="fa-solid fa-chevron-right"></i> File & Image Bulk Processors</li>
+                    <li><i class="fa-solid fa-chevron-right"></i> Scheduled Cron Jobs & Alerts</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                <h3>Data Analysis & Visualization</h3>
+                <p>Clean raw, messy business spreadsheets and transform them into interactive dashboards that show key metrics clearly.</p>
+                <ul class="service-bullets">
+                    <li><i class="fa-solid fa-chevron-right"></i> PowerBI Dashboards & Reports</li>
+                    <li><i class="fa-solid fa-chevron-right"></i> Python Pandas Data Cleaning</li>
+                    <li><i class="fa-solid fa-chevron-right"></i> SQL Database Optimization</li>
+                </ul>
             </div>
         </div>
     </section>
 
     <section id="projects" class="projects-section">
-        <h2 class="section-title">Featured Projects</h2>
+        <span class="section-tag center">Case Studies & Code</span>
+        <h2 class="section-title">Successful Proof of Concepts</h2>
+        <p class="section-sub">These projects showcase exactly what I can build for your business. Click on any repository to view the production-ready code.</p>
+        
         <div class="projects-grid">
-            <!-- 1 -->
-            <div class="project-card">
+            <!-- 1: Company Web Scraping -->
+            <div class="project-card featured">
                 <div class="project-content">
-                    <span class="project-tag">Node.js / Puppeteer</span>
-                    <h3>Company Data Extractor</h3>
-                    <p>An automated web scraper that intelligently queries Google and extracts official company domains.</p>
-                    <a href="https://github.com/AKANSHA200165/company_website_extractor" target="_blank" class="project-link">View Repository ➔</a>
+                    <span class="project-tag-badge">Web Scraping / Puppeteer</span>
+                    <h3>Automated Business Lead Extractor</h3>
+                    <p>Intelligently queries online databases and extracts verified company domains, saving clients 15+ hours of manual data entry weekly.</p>
+                    <div class="project-features">
+                        <span><i class="fa-solid fa-gears"></i> Node.js & Puppeteer</span>
+                        <span><i class="fa-solid fa-file-csv"></i> CSV Auto-Export</span>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/AKANSHA200165/company_website_extractor" target="_blank" class="btn-card">View Project ➔</a>
+                    </div>
                 </div>
             </div>
-            <!-- 2 -->
+
+            <!-- 2: Lead Gen Automation -->
             <div class="project-card">
                 <div class="project-content">
-                    <span class="project-tag">Python / PowerBI</span>
-                    <h3>HR Dataset Analytics</h3>
-                    <p>Cleaned complex multilingual datasets and designed interactive PowerBI dashboards.</p>
-                    <a href="#" class="project-link">Coming Soon ➔</a>
+                    <span class="project-tag-badge">Automation / Scraping</span>
+                    <h3>LinkedIn Lead Gen Automation</h3>
+                    <p>Automated web scraping scripts designed to research profiles, capture key professional details, and extract prospective leads.</p>
+                    <div class="project-features">
+                        <span><i class="fa-brands fa-python"></i> Python</span>
+                        <span><i class="fa-solid fa-network-wired"></i> Web Automation</span>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/AKANSHA200165/automatedlinkedinresearch" target="_blank" class="btn-card">View Project ➔</a>
+                    </div>
                 </div>
             </div>
-            <!-- 3 -->
+
+            <!-- 3: Image processing -->
             <div class="project-card">
                 <div class="project-content">
-                    <span class="project-tag">PHP / SQL</span>
-                    <h3>Gym Management System</h3>
-                    <p>A robust backend system with a normalized relational database for managing memberships.</p>
-                    <a href="https://github.com/AKANSHA200165/Gym-Management-system" target="_blank" class="project-link">View Repository ➔</a>
+                    <span class="project-tag-badge">Python / Utilities</span>
+                    <h3>Smart Image & Byte-Level Resizer</h3>
+                    <p>Clever algorithmic tool utilizing iterative quality feedback and trailing null-byte padding to resize and pad images perfectly to meet strict portal validation standards.</p>
+                    <div class="project-features">
+                        <span><i class="fa-brands fa-python"></i> Python Pillow</span>
+                        <span><i class="fa-solid fa-code"></i> Memory Buffers</span>
+                    </div>
+                    <div class="card-footer">
+                        <a href="#" class="btn-card">Code Demo ➔</a>
+                    </div>
                 </div>
             </div>
-            <!-- 4 -->
+
+            <!-- 4: HR Analytics -->
             <div class="project-card">
                 <div class="project-content">
-                    <span class="project-tag">Data Analysis</span>
-                    <h3>Cricket Data Analysis</h3>
-                    <p>Comprehensive data analysis on cricket statistics to extract actionable insights.</p>
-                    <a href="https://github.com/AKANSHA200165/cricket-data-analysis" target="_blank" class="project-link">View Repository ➔</a>
+                    <span class="project-tag-badge">Data Analysis / PowerBI</span>
+                    <h3>HR Dataset Analytics & KPI Dashboard</h3>
+                    <p>Cleaned multilingual datasets and built interactive, filterable dashboards displaying critical company performance KPIs.</p>
+                    <div class="project-features">
+                        <span><i class="fa-solid fa-chart-column"></i> PowerBI</span>
+                        <span><i class="fa-brands fa-python"></i> Pandas</span>
+                    </div>
+                    <div class="card-footer">
+                        <a href="#" class="btn-card">Coming Soon ➔</a>
+                    </div>
                 </div>
             </div>
-            <!-- 5 -->
+
+            <!-- 5: Gym Management -->
             <div class="project-card">
                 <div class="project-content">
-                    <span class="project-tag">Data Analysis</span>
-                    <h3>Mobile Manufacture Analyst</h3>
-                    <p>Analyzing trends and manufacturing data for mobile devices using advanced tools.</p>
-                    <a href="https://github.com/AKANSHA200165/Mobile_manufacturedata_analyst" target="_blank" class="project-link">View Repository ➔</a>
+                    <span class="project-tag-badge">Database / PHP</span>
+                    <h3>Gym Management Admin System</h3>
+                    <p>A full relational database model with normalized structures and forms to manage client administrative memberships.</p>
+                    <div class="project-features">
+                        <span><i class="fa-solid fa-database"></i> SQL / DBMS</span>
+                        <span><i class="fa-brands fa-php"></i> PHP Backend</span>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/AKANSHA200165/Gym-Management-system" target="_blank" class="btn-card">View Project ➔</a>
+                    </div>
                 </div>
             </div>
-            <!-- 6 -->
+
+            <!-- 6: Mobile analyst -->
             <div class="project-card">
                 <div class="project-content">
-                    <span class="project-tag">HTML / Dashboard</span>
-                    <h3>Loan Analyst Dashboard</h3>
-                    <p>A frontend dashboard designed for analyzing loan data and metrics.</p>
-                    <a href="https://github.com/AKANSHA200165/loan_analyst_dashboard" target="_blank" class="project-link">View Repository ➔</a>
-                </div>
-            </div>
-            <!-- 7 -->
-            <div class="project-card">
-                <div class="project-content">
-                    <span class="project-tag">JavaScript / Algorithms</span>
-                    <h3>Sorting Visualizer</h3>
-                    <p>An interactive web application built to visualize complex sorting algorithms in real-time.</p>
-                    <a href="https://github.com/AKANSHA200165/sorting-visualizer" target="_blank" class="project-link">View Repository ➔</a>
-                </div>
-            </div>
-            <!-- 8 -->
-            <div class="project-card">
-                <div class="project-content">
-                    <span class="project-tag">JavaScript / Game</span>
-                    <h3>Sudoku Logic Solver</h3>
-                    <p>A web-based Sudoku game and algorithmic solver.</p>
-                    <a href="https://github.com/AKANSHA200165/sudoku" target="_blank" class="project-link">View Repository ➔</a>
-                </div>
-            </div>
-            <!-- 9 -->
-            <div class="project-card">
-                <div class="project-content">
-                    <span class="project-tag">Python / Bot</span>
-                    <h3>Audio Video Bot</h3>
-                    <p>A Python-based bot for processing and managing audio/video files.</p>
-                    <a href="https://github.com/AKANSHA200165/audiovideo_bot" target="_blank" class="project-link">View Repository ➔</a>
-                </div>
-            </div>
-            <!-- 10 -->
-            <div class="project-card">
-                <div class="project-content">
-                    <span class="project-tag">Python / Data</span>
-                    <h3>Carbon Footprint</h3>
-                    <p>A tool to calculate and analyze carbon footprints for sustainability tracking.</p>
-                    <a href="https://github.com/AKANSHA200165/carbon_footprint" target="_blank" class="project-link">View Repository ➔</a>
-                </div>
-            </div>
-            <!-- 11 -->
-            <div class="project-card">
-                <div class="project-content">
-                    <span class="project-tag">Automation</span>
-                    <h3>LinkedIn Research Automation</h3>
-                    <p>Web scraping and automation scripts for researching LinkedIn profiles and companies.</p>
-                    <a href="https://github.com/AKANSHA200165/automatedlinkedinresearch" target="_blank" class="project-link">View Repository ➔</a>
-                </div>
-            </div>
-            <!-- 12 -->
-            <div class="project-card">
-                <div class="project-content">
-                    <span class="project-tag">HTML / Frontend</span>
-                    <h3>Frontend Layout</h3>
-                    <p>A frontend assignment demonstrating clean HTML/CSS structuring.</p>
-                    <a href="https://github.com/AKANSHA200165/90NORTHASS" target="_blank" class="project-link">View Repository ➔</a>
+                    <span class="project-tag-badge">Data Analysis</span>
+                    <h3>Mobile Manufacture Analytics</h3>
+                    <p>Data analysis workflows exploring mobile manufacturing trends, hardware configurations, and market dynamics.</p>
+                    <div class="project-features">
+                        <span><i class="fa-brands fa-python"></i> Pandas / Jupyter</span>
+                        <span><i class="fa-solid fa-chart-line"></i> Statistics</span>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/AKANSHA200165/Mobile_manufacturedata_analyst" target="_blank" class="btn-card">View Project ➔</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
+    <section class="cta-banner">
+        <div class="cta-container">
+            <h2>Need a custom scraper or automated workflow built?</h2>
+            <p>Tell me about your business challenge, and I'll build a proof-of-concept prototype for free. If you like it, we can work together!</p>
+            <a href="#contact" class="btn-primary large"><i class="fa-solid fa-envelope"></i> Pitch Your Idea / Problem</a>
+        </div>
+    </section>
+
     <footer id="contact">
-        <h2>Let's build something great.</h2>
-        <p>Currently open for Data Analyst and Automation Engineering roles.</p>
-        <a href="mailto:akanshanautiyal065@gmail.com" class="btn-primary">Get In Touch</a>
-        <p class="copyright">© 2026 Akansha. All rights reserved.</p>
+        <div class="footer-container">
+            <h2>Let's discuss your next project.</h2>
+            <p class="footer-desc">I am currently booking freelance projects for custom automation, scraping, and dashboard analytics roles.</p>
+            
+            <div class="contact-methods">
+                <a href="mailto:akanshanautiyal065@gmail.com" class="contact-pill"><i class="fa-solid fa-envelope"></i> akanshanautiyal065@gmail.com</a>
+                <a href="https://github.com/AKANSHA200165" target="_blank" class="contact-pill"><i class="fa-brands fa-github"></i> GitHub Profile</a>
+                <a href="https://www.linkedin.com/in/akanshanautiyal065/" target="_blank" class="contact-pill"><i class="fa-brands fa-linkedin"></i> LinkedIn Profile</a>
+            </div>
+            
+            <p class="copyright">© 2026 Akansha. Dedicated to streamlining business operations. All rights reserved.</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>
 </body>
 </html>
+
